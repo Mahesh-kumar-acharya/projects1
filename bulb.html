@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .bulb{
+            width: 100px;
+            height: 100px;
+            background-color: #ffd700;
+            border-radius: 50%;
+            margin: 60px auto;
+            box-shadow: 0 0 20px orange;
+            transition: box-shadow 0.3s, background 0.3s;
+            cursor: pointer;
+            display: block;
+        }
+
+        .glowing{
+            background: rgb(197, 64, 11);
+            box-shadow: 0 0 40px 20px rgb(255, 255, 255), 0 0 60px 40px rgb(218, 201, 159);
+        }
+    </style>
+</head>
+<body>
+    <div class="bulb" id="bulb"></div>
+    <script>
+        const bulb = document.getElementById('bulb');
+        bulb.addEventListener("db-click", function(){
+            bulb.classList.toggle('glowing');
+        });
+    </script>
+</body>
+</html>
